@@ -14,11 +14,11 @@ export default function DashboardLayout({ links, children, title }) {
 
   return (
     <div className="flex min-h-screen bg-surface">
-      <aside className="hidden w-64 shrink-0 border-r border-border bg-card lg:flex lg:flex-col">
-        <div className="flex h-16 items-center border-b border-border px-6">
+      <aside className="sticky top-0 hidden h-screen w-64 shrink-0 border-r border-border bg-card lg:flex lg:flex-col">
+        <div className="flex h-16 shrink-0 items-center border-b border-border px-6">
           <Logo />
         </div>
-        <nav className="flex-1 space-y-1 px-3 py-6">
+        <nav className="flex-1 space-y-1 overflow-y-auto px-3 py-6">
           {links.map((link) => (
             <NavLink
               key={link.to}

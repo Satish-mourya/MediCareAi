@@ -140,10 +140,6 @@ export default function SymptomChecker() {
                 </div>
               )}
             </div>
-
-            <p className="mt-5 rounded-xl bg-surface p-3 text-xs italic text-ink/50">
-              {result.analysis.disclaimer}
-            </p>
           </div>
 
           <div>
